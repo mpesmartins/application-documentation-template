@@ -1,0 +1,16 @@
+{
+    "recommendations": [
+        "yzhang.markdown-all-in-one",
+        "shd101wyy.markdown-preview-enhanced",
+        "hediet.vscode-drawio",
+        "bierner.markdown-mermaid",
+        "eamodio.gitlens",
+        "mhutchie.git-graph",
+        "redhat.vscode-yaml",
+        "redhat.vscode-xml",
+        "editorconfig.editorconfig",
+        "usernamehw.errorlens",
+        "gruntfuggly.todo-tree",
+        "pkief.material-icon-theme"
+    ]
+}

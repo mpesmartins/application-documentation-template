@@ -1,0 +1,1 @@
+{ "editor.formatOnSave": true, "files.insertFinalNewline": true, "files.trimTrailingWhitespace": true, "editor.wordWrap": "on", "files.autoSave": "afterDelay", "workbench.iconTheme": "material-icon-theme", "editor.minimap.enabled": false, "markdown.preview.breaks": true }
